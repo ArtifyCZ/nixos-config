@@ -121,6 +121,7 @@
     fastfetch
     gnome-tweaks
     gnumake
+    grok-build
     qemu
     vulkan-tools
     wget
