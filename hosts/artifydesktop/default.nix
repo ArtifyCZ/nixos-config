@@ -117,6 +117,7 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
     claude-code
+    codex
     fastfetch
     gnome-tweaks
     gnumake
