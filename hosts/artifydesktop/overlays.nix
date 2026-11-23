@@ -46,5 +46,7 @@
         };
       }
     )
+
+    inputs.t3code.overlays.default
   ];
 }

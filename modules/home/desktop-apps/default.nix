@@ -56,6 +56,7 @@ in
           remmina
           signal-desktop
           tor-browser
+          t3code
           velotown-stoat
           vlc
           vscode

@@ -127,6 +127,8 @@
     wget
   ];
 
+  programs.appimage.enable = true;
+  programs.appimage.binfmt = true;
   programs.firefox.enable = true;
   programs.git.enable = true;
   programs.nix-ld.enable = true;

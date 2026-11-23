@@ -105,7 +105,28 @@
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs",
+        "t3code": "t3code",
         "treefmt-nix": "treefmt-nix"
+      }
+    },
+    "t3code": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795435658,
+        "narHash": "sha256-zoUD/Jx8L38+UR4eN49o3QiW5X8jfRVhDA2nVlhzvxs=",
+        "owner": "rodeyseijkens",
+        "repo": "t3code-nix",
+        "rev": "f77a02883e71fa53fe66e80158d2072650c23af6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rodeyseijkens",
+        "repo": "t3code-nix",
+        "type": "github"
       }
     },
     "treefmt-nix": {
