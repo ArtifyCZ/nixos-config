@@ -52,6 +52,7 @@ in
           jetbrains.rider
           obsidian
           openttd-jgrpp
+          papers
           prismlauncher
           remmina
           signal-desktop
