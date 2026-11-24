@@ -50,6 +50,7 @@ in
           jetbrains-mono
           jetbrains.clion
           jetbrains.rider
+          jetbrains.phpstorm
           obsidian
           openttd-jgrpp
           papers
