@@ -13,6 +13,7 @@
   system.stateVersion = 7;
 
   environment.systemPackages = with pkgs; [
+    ansible-language-server
     codex
     nixos-rebuild
     qemu
