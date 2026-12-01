@@ -207,6 +207,12 @@
   # Allow unfree packages (required for Nvidia drivers)
   nixpkgs.config.allowUnfree = true;
 
+  nixpkgs.config.permittedInsecurePackages = [
+    # These two have been marked as insecure, see https://github.com/NixOS/nixpkgs/issues/590447
+    "clion-2026.2.4.1"
+    "rider-2026.2.4"
+  ];
+
   # Enable Graphics
   hardware.graphics = {
     enable = true;
