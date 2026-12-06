@@ -20,13 +20,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    t3code = {
+      url = "github:rodeyseijkens/t3code-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
-    t3code = {
-        url = "github:rodeyseijkens/t3code-nix";
-        inputs.nixpkgs.follows = "nixpkgs";
     };
     # keep-sorted end
   };
