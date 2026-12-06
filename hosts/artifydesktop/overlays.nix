@@ -48,5 +48,21 @@
     )
 
     inputs.t3code.overlays.default
+
+    (final: prev: {
+      # See: https://github.com/NixOS/nixpkgs/issues/587050
+      # Remove once this gets to nixos-unstable: https://github.com/NixOS/nixpkgs/pull/596428
+      discord = prev.discord.override {
+        unwrappedDiscord = prev.discord.passthru.unwrappedDiscord.overrideAttrs (oldAttrs: {
+          nativeBuildInputs = (oldAttrs.nativeBuildInputs or [ ]) ++ [ final.jq ];
+          postInstall = (oldAttrs.postInstall or "") + ''
+            jq --arg root "$out/opt/Discord/modules" \
+              '. + { disableUpdater: true, localModulesRoot: $root }' \
+              "$out/opt/Discord/resources/build_info.json" > "$out/opt/Discord/resources/build_info.json.tmp"
+            mv "$out/opt/Discord/resources/build_info.json.tmp" "$out/opt/Discord/resources/build_info.json"
+          '';
+        });
+      };
+    })
   ];
 }
