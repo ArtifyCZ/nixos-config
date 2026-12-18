@@ -43,20 +43,20 @@ in
       lib.mkMerge [
         (lib.mkIf isLinux [
           cinny-desktop
+          clion
           discord
           element-desktop
           heroic
           inter
           jetbrains-mono
-          jetbrains.clion
-          jetbrains.rider
-          jetbrains.rust-rover
-          jetbrains.phpstorm
           obsidian
           openttd-jgrpp
           papers
+          phpstorm
           prismlauncher
           remmina
+          rider
+          rust-rover
           signal-desktop
           tor-browser
           t3code
