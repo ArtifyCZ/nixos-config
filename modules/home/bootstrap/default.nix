@@ -33,6 +33,7 @@ in
     useUserPackages = true;
     extraSpecialArgs = {
       inherit self;
+      inherit (inputs) zen-browser;
     };
     sharedModules = [
       "${self}/modules/home/user-profile"

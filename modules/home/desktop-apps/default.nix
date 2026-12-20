@@ -1,6 +1,6 @@
 {
   config,
-  inputs',
+  zen-browser,
   lib,
   pkgs,
   ...
@@ -33,6 +33,10 @@ let
 in
 
 {
+  imports = [
+    zen-browser.homeModules.beta
+  ];
+
   options.homeProfile.desktopApps = {
     enable = lib.mkEnableOption "Enable desktop (GUI) apps";
   };
@@ -74,6 +78,7 @@ in
     fonts.fontconfig.enable = isLinux;
 
     programs.zed-editor.enable = isLinux;
+    programs.zen-browser.enable = isLinux;
 
     programs.zed-editor = {
       extensions = [
