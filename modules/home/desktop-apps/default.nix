@@ -79,6 +79,7 @@ in
 
     programs.zed-editor.enable = isLinux;
     programs.zen-browser.enable = isLinux;
+    programs.zen-browser.setAsDefaultBrowser = isLinux;
 
     programs.zed-editor = {
       extensions = [
